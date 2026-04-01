@@ -1,0 +1,142 @@
+.a1{
+    transition: transform 0.3s ease-in-out;
+}
+
+.a1:hover{
+    transform: translateY(-5px);
+}
+
+.a2{
+    transition: transform 0.3s ease-in-out;
+}
+.a2:hover{
+    transform: translateY(-5px);
+}
+
+.a3{
+    transition: transform 0.3s ease-in-out;
+}
+.a3:hover{
+    transform: translateY(-5px);
+}
+
+
+
+.a4{
+    transition: transform 0.3s ease-in-out;
+}
+.a4:hover{
+    transform: translateY(-5px);
+}
+
+.logo{
+    transition: transform 0.3s ease-in-out;
+}
+.logo:hover{
+    transform: translateY(-5px);
+}
+
+
+
+/* animations */
+
+@keyframes SlideInDown{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform: translateY(0);
+    }
+}
+
+
+nav{
+    animation:SlideInDown 1.3s ease-in-out;
+}
+
+
+
+@keyframes SlideInLeft{
+    from{
+        opacity: 0%;
+        transform:translateX(-500px)
+    }
+    to{
+        opacity: 100%;
+        transform:translateX(0px)
+    }
+}
+
+@keyframes SlideInRight{
+    from{
+        
+        transform:translateX(500px)
+    }
+    to{
+        
+        transform:translateX(0px)
+    }
+}
+
+
+
+.content p{
+    animation: SlideInLeft 1.3s ease-in-out;
+}
+.content img{
+    animation: SlideInRight 1.3s ease-in-out;
+}
+
+
+@keyframes opacity{
+    from{
+        opacity: 0%;
+    }
+    to{
+        opacity: 100%;
+    }
+}
+
+.top{
+    animation: opacity 2.5s ease-in-out;
+
+}
+.name{
+    animation: opacity 2s ease-in-out;
+
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+
+.main-info h4{
+    animation: SlideInLeft 1.3s ease-in-out;    
+}
+
+.main-info img{
+    animation: SlideInRight 1.3s ease-in-out;
+}
+
+
+
+@keyframes SlideInUp{
+    from{
+        opacity: 0%;
+        transform: translateY(200px);
+    }
+    to{
+        opacity: 100%;
+        transform: translateY(0);
+    }
+}
+.step-2{
+    animation: SlideInUp 1.3s ease-in-out;
+}
+
+
+
