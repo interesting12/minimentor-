@@ -115,11 +115,11 @@ html{
 
 
 .main-info h4{
-    animation: SlideInLeft 1.3s ease-in-out;    
+       
 }
 
 .main-info img{
-    animation: SlideInRight 1.3s ease-in-out;
+    
 }
 
 
@@ -135,7 +135,7 @@ html{
     }
 }
 .step-2{
-    animation: SlideInUp 1.3s ease-in-out;
+   
 }
 
 
